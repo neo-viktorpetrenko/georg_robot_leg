@@ -20,4 +20,4 @@ This is the workflow for choosing springs:
 4. Change the Spring Strength until the moment in the graph for the Knee joint is best compensated.
 5. Repeat step 3 & 4 for the foot joint.
 
-![Example Graph](/Graphs/images/ExampleGraphs.png)
+![Example Graph](Graphs/ExampleGraphs.png)
