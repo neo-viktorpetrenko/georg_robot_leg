@@ -3,6 +3,10 @@
 These python scripts were written to assist in choosing springs for a 3 axis robot leg, that would compensate most of the moment acting on the joints.
 
 ## Use
+Install the following python packages:
+- numpy
+- PySide6
+- vector
 Download the two python scripts and run `pyton <filename>`where you saved them.
 
 If you open the file spring_moment_graphs, you'll get the graphs as a matplotlib window.
@@ -15,3 +19,5 @@ This is the workflow for choosing springs:
 3. Change around the leg parameters for the upper spring to bring the Curve for "Spring Length Knee Joint" in between the red limit lines.
 4. Change the Spring Strength until the moment in the graph for the Knee joint is best compensated.
 5. Repeat step 3 & 4 for the foot joint.
+
+![Example Graph](/Graphs/images/ExampleGraphs.png)
